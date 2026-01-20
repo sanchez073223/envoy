@@ -30,6 +30,9 @@ The Redis project offers a thorough reference on partitioning as it relates to R
 * Request mirroring for all requests or write requests only.
 * Control :ref:`read requests routing<envoy_v3_api_field_extensions.filters.network.redis_proxy.v3.RedisProxy.ConnPoolSettings.read_policy>`. This only works with Redis Cluster.
 
+.. note::
+  Redis Sentinel is not currently supported.
+
 **Planned future enhancements**:
 
 * Additional timing stats.
